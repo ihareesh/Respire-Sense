@@ -1,4 +1,4 @@
-# Respire Sense: Contactless Ultrasonic Respiratory Rate Monitor
+# RespireSense: Contactless Ultrasonic Respiratory Rate Monitor
 
 A non-invasive, Arduino-based respiratory monitoring system that measures breathing patterns using an ultrasonic sensor (HC-SR04). This project was developed as part of the Skill Development Course (Level 1: Sensors and System Engineering) at the College of Engineering, Guindy, Anna University.
 
