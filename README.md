@@ -17,6 +17,11 @@ Traditional respiratory monitoring methods like spirometry and capnography are o
 *   Buzzer / LED (Alert Mechanism)
 *   Breadboard & Jumper Wires
 
+## 📸 Circuit & Schematic Diagrams
+
+![Circuit Diagram](Circuit_Diagram.jpg)
+
+![Schematic Diagram](Schematic_Circuit_Diagram.jpg)
 ## ⚙️ How It Works
 1.  **Distance Measurement:** The ultrasonic sensor emits high-frequency sound pulses. The time taken for the echo to return calculates the distance to the chest.
 2.  **Cycle Detection:** 
